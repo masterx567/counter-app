@@ -1,10 +1,12 @@
 # Counter App
 
-Progetto start2impact: un contatore fatto in JavaScript.
+> **Fissa un traguardo. Conta ogni passo.**
+
+Progetto start2impact: un contatore fatto in JavaScript, dentro una landing page.
 
 **Link per provarlo: https://masterx567.github.io/counter-app/**
 
-![screenshot](img/screenshot.jpg)
+![Screenshot della landing page](img/screenshot.jpg)
 
 ## Descrizione
 
