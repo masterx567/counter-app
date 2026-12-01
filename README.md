@@ -1,54 +1,35 @@
 # Counter App
 
-### 🔗 [Prova l'applicazione live](https://masterx567.github.io/counter-app/)
+Progetto start2impact: un contatore fatto in JavaScript.
 
-Semplice applicazione web che simula un contatore: l'utente può aumentarne o diminuirne il valore con i pulsanti **+** e **−**.
-Progetto realizzato per il corso JavaScript di start2impact.
+👉 **Link per provarlo: https://masterx567.github.io/counter-app/**
 
-![Screenshot dell'applicazione](img/screenshot.jpg)
+![screenshot](img/screenshot.jpg)
 
-## Funzionalità
+## Descrizione
 
-- Valore iniziale del counter a **0**
-- Pulsanti **+** e **−** per incrementare e decrementare
-- Pulsante **Reset** per azzerare il valore
-- **Salvataggio automatico** del valore in `localStorage` (resta dopo il ricaricamento della pagina)
-- **Scorciatoie da tastiera**: `+` / `↑` per aumentare, `-` / `↓` per diminuire
-- Colore del valore: verde se positivo, rosso se negativo
-- Interfaccia accessibile (`aria-label`, `aria-live`, focus visibile)
+L'app mostra un numero che parte da 0. Con il pulsante **+** il numero aumenta di 1, con il pulsante **-** diminuisce di 1.
 
-## Tecnologie
+Ho aggiunto anche:
+- un pulsante **Reset** per tornare a 0
+- il salvataggio del valore con localStorage, così se ricarico la pagina il numero rimane
+- il numero diventa verde se è positivo e rosso se è negativo
 
-- HTML5
-- CSS3
-- JavaScript puro (nessun framework o libreria)
+## Come è fatto
 
-L'intera interfaccia (titolo, valore e pulsanti) è creata dinamicamente con la manipolazione del DOM: `index.html` contiene solo il contenitore `#app`.
+Ho usato solo HTML, CSS e JavaScript, senza framework.
+Nel file index.html c'è solo un div vuoto, tutti gli elementi (titolo, numero e pulsanti) li creo con JavaScript.
 
-## Struttura del progetto
+- `index.html` → pagina principale
+- `css/style.css` → stile
+- `js/counter.js` → funzioni per cambiare il valore (incrementa, decrementa, reset)
+- `js/main.js` → crea gli elementi della pagina e mostra il valore
+- `img/` → screenshot
 
-```
-counter-app/
-├── index.html      # Pagina con il contenitore #app
-├── css/
-│   └── style.css   # Stile dell'applicazione
-├── js/
-│   ├── counter.js  # Logica: cambio valore e salvataggio
-│   ├── ui.js       # Interfaccia: creazione DOM e visualizzazione valore
-│   └── main.js     # Avvio: collega logica, interfaccia ed eventi
-└── img/
-    └── screenshot.jpg
-```
+## Come provarlo in locale
 
-## Avvio in locale
-
-```bash
-git clone https://github.com/masterx567/counter-app.git
-cd counter-app
-```
-
-Apri `index.html` nel browser (oppure usa un server locale, ad esempio l'estensione Live Server di VS Code).
+Scaricare il progetto e aprire `index.html` nel browser.
 
 ## Autore
 
-**Daniele Acunzo** — [GitHub](https://github.com/masterx567)
+Daniele Acunzo

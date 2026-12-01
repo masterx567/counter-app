@@ -1,15 +1,23 @@
-// Logica del counter: stato e modifica del valore, salvato in localStorage.
-const STORAGE_KEY = 'counter-value';
+// valore del contatore, parte da quello salvato (se c'è) altrimenti da 0
+let count = Number(localStorage.getItem("count")) || 0;
 
-function loadCounter() {
-  const saved = Number(localStorage.getItem(STORAGE_KEY));
-  return Number.isInteger(saved) ? saved : 0;
+function incrementa() {
+  count = count + 1;
+  aggiorna();
 }
 
-function saveCounter(value) {
-  localStorage.setItem(STORAGE_KEY, String(value));
+function decrementa() {
+  count = count - 1;
+  aggiorna();
 }
 
-function changeCounter(value, step) {
-  return value + step;
+function reset() {
+  count = 0;
+  aggiorna();
+}
+
+// salva il valore e lo mostra a schermo
+function aggiorna() {
+  localStorage.setItem("count", count);
+  mostraValore();
 }
