@@ -1,13 +1,15 @@
-// valore del contatore, parte da quello salvato (se c'è) altrimenti da 0
+// dati del contatore, letti da localStorage se ci sono
 let count = Number(localStorage.getItem("count")) || 0;
+let obiettivo = Number(localStorage.getItem("obiettivo")) || 10;
+let passo = 1;
 
 function incrementa() {
-  count = count + 1;
+  count = count + passo;
   aggiorna();
 }
 
 function decrementa() {
-  count = count - 1;
+  count = count - passo;
   aggiorna();
 }
 
@@ -16,8 +18,27 @@ function reset() {
   aggiorna();
 }
 
-// salva il valore e lo mostra a schermo
+function cambiaPasso(nuovoPasso) {
+  passo = nuovoPasso;
+}
+
+function cambiaObiettivo(nuovoObiettivo) {
+  // accetto solo numeri interi maggiori di 0
+  if (Number.isInteger(nuovoObiettivo) && nuovoObiettivo > 0) {
+    obiettivo = nuovoObiettivo;
+    aggiorna();
+  }
+}
+
+// percentuale verso l'obiettivo, tra 0 e 100
+function calcolaPercentuale() {
+  const percentuale = (count / obiettivo) * 100;
+  return Math.min(Math.max(percentuale, 0), 100);
+}
+
+// salva i dati e aggiorna lo schermo
 function aggiorna() {
   localStorage.setItem("count", count);
+  localStorage.setItem("obiettivo", obiettivo);
   mostraValore();
 }

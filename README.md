@@ -11,8 +11,10 @@ Progetto start2impact: un contatore fatto in JavaScript.
 L'app mostra un numero che parte da 0. Con il pulsante **+** il numero aumenta di 1, con il pulsante **-** diminuisce di 1.
 
 Ho aggiunto anche:
+- un **obiettivo** da impostare, con una **barra di avanzamento** e un messaggio quando lo raggiungi
+- la scelta del **passo** (1, 5 o 10)
 - un pulsante **Reset** per tornare a 0
-- il salvataggio del valore con localStorage, così se ricarico la pagina il numero rimane
+- il salvataggio del valore e dell'obiettivo con localStorage, così se ricarico la pagina i dati rimangono
 - il numero diventa verde se è positivo e rosso se è negativo
 
 ## Come è fatto
@@ -22,8 +24,8 @@ La pagina è una landing page; nella sezione "Prova il contatore" c'è un div vu
 
 - `index.html` → landing page (header, presentazione, contatore, funzioni, footer)
 - `css/style.css` → stile
-- `js/counter.js` → funzioni per cambiare il valore (incrementa, decrementa, reset)
-- `js/main.js` → crea gli elementi della pagina e mostra il valore
+- `js/counter.js` → funzioni per cambiare il valore (incrementa, decrementa, reset, obiettivo, passo, percentuale)
+- `js/main.js` → crea gli elementi del contatore e mostra valore, barra e messaggio
 - `img/` → screenshot
 
 ## Come provarlo in locale
