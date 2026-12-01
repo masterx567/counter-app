@@ -2,7 +2,7 @@
 
 Progetto start2impact: un contatore fatto in JavaScript.
 
-👉 **Link per provarlo: https://masterx567.github.io/counter-app/**
+**Link per provarlo: https://masterx567.github.io/counter-app/**
 
 ![screenshot](img/screenshot.jpg)
 
