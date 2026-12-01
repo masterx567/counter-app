@@ -107,7 +107,12 @@ function mostraValore() {
     messaggio.innerText = "Obiettivo raggiunto!";
     riempimento.classList.add("completo");
   } else {
-    messaggio.innerText = "Mancano " + (obiettivo - count) + " per l'obiettivo";
+    const mancano = obiettivo - count;
+    if (mancano === 1) {
+      messaggio.innerText = "Manca 1 per l'obiettivo";
+    } else {
+      messaggio.innerText = "Mancano " + mancano + " per l'obiettivo";
+    }
     riempimento.classList.remove("completo");
   }
 }

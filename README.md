@@ -8,13 +8,13 @@ Progetto start2impact: un contatore fatto in JavaScript.
 
 ## Descrizione
 
-L'app mostra un numero che parte da 0. Con il pulsante **+** il numero aumenta di 1, con il pulsante **-** diminuisce di 1.
+L'app mostra un numero che parte sempre da 0 quando apri la pagina. Con il pulsante **+** il numero aumenta di 1, con il pulsante **-** diminuisce di 1.
 
 Ho aggiunto anche:
 - un **obiettivo** da impostare, con una **barra di avanzamento** e un messaggio quando lo raggiungi
 - la scelta del **passo** (1, 5 o 10)
 - un pulsante **Reset** per tornare a 0
-- il salvataggio del valore e dell'obiettivo con localStorage, così se ricarico la pagina i dati rimangono
+- il salvataggio dell'obiettivo con localStorage, così se ricarico la pagina resta impostato (il contatore invece riparte da 0, come richiesto)
 - il numero diventa verde se è positivo e rosso se è negativo
 
 ## Come è fatto

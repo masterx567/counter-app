@@ -1,5 +1,5 @@
-// dati del contatore, letti da localStorage se ci sono
-let count = Number(localStorage.getItem("count")) || 0;
+// il contatore parte sempre da 0, l'obiettivo invece viene ricordato
+let count = 0;
 let obiettivo = Number(localStorage.getItem("obiettivo")) || 10;
 let passo = 1;
 
@@ -36,9 +36,8 @@ function calcolaPercentuale() {
   return Math.min(Math.max(percentuale, 0), 100);
 }
 
-// salva i dati e aggiorna lo schermo
+// salva l'obiettivo e aggiorna lo schermo
 function aggiorna() {
-  localStorage.setItem("count", count);
   localStorage.setItem("obiettivo", obiettivo);
   mostraValore();
 }
