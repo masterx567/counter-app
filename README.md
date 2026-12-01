@@ -18,9 +18,9 @@ Ho aggiunto anche:
 ## Come è fatto
 
 Ho usato solo HTML, CSS e JavaScript, senza framework.
-Nel file index.html c'è solo un div vuoto, tutti gli elementi (titolo, numero e pulsanti) li creo con JavaScript.
+La pagina è una landing page; nella sezione "Prova il contatore" c'è un div vuoto e tutti gli elementi del contatore (titolo, numero e pulsanti) li creo con JavaScript.
 
-- `index.html` → pagina principale
+- `index.html` → landing page (header, presentazione, contatore, funzioni, footer)
 - `css/style.css` → stile
 - `js/counter.js` → funzioni per cambiare il valore (incrementa, decrementa, reset)
 - `js/main.js` → crea gli elementi della pagina e mostra il valore

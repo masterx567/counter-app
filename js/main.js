@@ -2,7 +2,7 @@
 const app = document.getElementById("app");
 
 const titolo = document.createElement("h1");
-titolo.innerText = "Counter";
+titolo.innerText = "Il tuo contatore";
 
 const valore = document.createElement("p");
 valore.id = "valore";

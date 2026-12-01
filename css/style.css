@@ -1,17 +1,99 @@
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f0f0f0;
-  display: flex;
-  justify-content: center;
-  margin-top: 100px;
+* {
+  box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #222;
+  background-color: white;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: white;
+  box-shadow: 0 2px 5px #ddd;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #4a6cf7;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #222;
+}
+
+nav a:hover {
+  color: #4a6cf7;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #4a6cf7, #8e54e9);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin: 0 0 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.cta {
+  background-color: white;
+  color: #4a6cf7;
+  padding: 12px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* SEZIONI */
+.sezione {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.sezione h2 {
+  font-size: 32px;
+  margin-top: 0;
+}
+
+.grigia {
+  background-color: #f4f5fb;
+}
+
+/* COUNTER */
 #app {
+  display: inline-block;
   background-color: white;
   padding: 30px 50px;
   border-radius: 10px;
-  text-align: center;
-  box-shadow: 0 0 10px #ccc;
+  box-shadow: 0 0 15px #ccc;
 }
 
 .contenitore {
@@ -48,4 +130,56 @@ body {
   margin-top: 20px;
   padding: 8px 16px;
   cursor: pointer;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  width: 260px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ddd;
+}
+
+.card h3 {
+  font-size: 18px;
+}
+
+/* PASSI */
+.passi {
+  display: inline-block;
+  text-align: left;
+  font-size: 18px;
+  line-height: 2;
+}
+
+/* FOOTER */
+footer {
+  background-color: #222;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 0 10px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
 }
